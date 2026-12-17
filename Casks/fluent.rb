@@ -1,6 +1,6 @@
 cask "fluent" do
-  version "2.3.11"
-  sha256 "de01ad370d2f0b9ec7d3b904fe3d3540347b28265b3a6e85925a8f4c95a8f466"
+  version "2.4.0"
+  sha256 "44f5bf6e7b900e35ab715d856d73cd739785cfc24da3c81eb0229c37a3562255"
 
   url "https://fluentmac.app/download/Fluent-#{version}.dmg"
   name "Fluent"
